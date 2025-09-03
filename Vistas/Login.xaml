@@ -1,0 +1,247 @@
+﻿<Window x:Class="FrontADEA.Vistas.Login"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:FrontADEA.Vistas"
+      mc:Ignorable="d" 
+      Title="Login" Height="550" Width="800"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        AllowsTransparency="True"
+        MouseDown="Window_MouseDown">
+
+    <Border CornerRadius="30">
+        <Border.Background>
+            <ImageBrush ImageSource="/Imagenes/adea-cloud.jpg"
+                        Stretch="UniformToFill"/>
+        </Border.Background>
+    
+        <Border CornerRadius="30"
+            BorderThickness="2"
+                Opacity="0.96">
+        <Border.BorderBrush>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="{StaticResource secundarioColor1}" Offset="0"/>
+                    <GradientStop Color="{StaticResource secundarioColor1}" Offset="0.75"/>
+                    <GradientStop Color="{StaticResource secundarioColor1}" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.BorderBrush>
+
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+                <GradientStop Color="SteelBlue" Offset="0"/>
+                <GradientStop Color="SteelBlue" Offset="0.75"/>
+            </LinearGradientBrush>
+        </Border.Background>
+
+            <Grid>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="1.5*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Grid.RowSpan="2" CornerRadius="30 0 0 30">
+                        <Border.Background>
+                            <ImageBrush ImageSource="/Imagenes/adea-cloud.jpg" Stretch="UniformToFill"/>
+                        </Border.Background>
+                    </Border>
+                
+                
+
+                <Grid Grid.Column="1">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="30"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                    
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition Width="25"/>
+                            <ColumnDefinition Width="25"/>
+                            <ColumnDefinition Width="20"/>
+                         
+                        </Grid.ColumnDefinitions>
+
+                    <TextBlock Text="LOGIN"
+                               Foreground="{StaticResource titulo1}"
+                               FontSize="25"
+                               FontFamily="Monserrat"
+                               Grid.Column="0"
+                               VerticalAlignment="Center"
+                               Margin="25,0,0,0"/>
+
+                    <Button x:Name="btnMinimizar"                         
+                            BorderThickness="0"
+                            Content="-"
+                            Foreground="White"
+                            FontSize="16"
+                            FontFamily="Monserrat"
+                            Cursor="Hand"
+                            Grid.Column="1"
+                            Click="btnMinimizar_Click">
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="DeepSkyBlue"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="SkyBlue"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="20" Height="20"
+                                        CornerRadius="10"
+                                        Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                </Border>
+                                
+                            </ControlTemplate>
+                        </Button.Template>
+                        
+                    </Button>
+
+                    <Button x:Name="btnCerrar"
+                            BorderThickness="0"
+                            Content="X"
+                            Foreground="White"
+                            FontSize="15"
+                            FontFamily="Monserrat"
+                            Cursor="Hand"
+                            Grid.Column="2"
+                            Click="btnCerrar_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="Red"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="Tomato"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="20" Height="20"
+                                        CornerRadius="10"
+                                        Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                </Border>
+
+                            </ControlTemplate>
+                        </Button.Template>
+
+                    </Button>
+
+                </Grid>
+
+                <StackPanel Width="300" Grid.Column="1" Orientation="Vertical" Margin="0,70,0,0">
+                    <Image Source="/FrontADEA;component/Imagenes/4a1a422e85e7ad686bc225c96b3c1df7.jpeg" Width="80" Height="80"/>
+
+                    <TextBlock Text="Usuario"
+                               Foreground="LightGray"
+                               FontSize="18"
+                               FontWeight="Medium"
+                               FontFamily="Monserrat"
+                               Margin="0,60,0,0"/>
+
+                    <TextBox x:Name="txtUsuario"
+                             FontSize="16"
+                             FontWeight="Medium"
+                              FontFamily="Monserrat"
+                             Foreground="White"
+                             CaretBrush="LightGray"
+                             BorderBrush="DarkGray"
+                             BorderThickness="0,0,0,1"
+                             Height="25"
+                             VerticalContentAlignment="Center"
+                             Margin="0,10,0,0"
+                             Padding="30,0,0,0">
+
+                        <TextBox.Background>
+                            <ImageBrush ImageSource="/Imagenes/icon-5359553_960_720.png"
+                                        Stretch="Uniform" AlignmentX="Left"/>
+                        </TextBox.Background>
+                        
+                    </TextBox>
+
+                    <TextBlock Text="Contraseña"
+                               Foreground="LightGray"
+                               FontSize="18"
+                               FontWeight="Medium"
+                               FontFamily="Monserrat"
+                               Margin="0,35,0,0"/>
+
+                    <PasswordBox x:Name="txtContraseña"
+                             FontSize="16"
+                             FontWeight="Medium"
+                              FontFamily="Monserrat"
+                             Foreground="White"
+                             CaretBrush="LightGray"
+                             BorderBrush="DarkGray"
+                             BorderThickness="0,0,0,1"
+                             Height="25"
+                             VerticalContentAlignment="Center"
+                             Margin="0,10,0,0"
+                             Padding="30,0,0,0">
+
+                        <PasswordBox.Background>
+                            <ImageBrush ImageSource="/Imagenes/png-clipart-computer-icons-acceso-microsoft-computer-program-microsoft-office-thumbnail.png  "
+                                        Stretch="Uniform" AlignmentX="Left"/>
+                        </PasswordBox.Background>
+
+                    </PasswordBox>
+
+                    <Button x:Name="btnLogin"
+                            BorderThickness="0"
+                            Content="ENTRAR"
+                            Foreground="White"
+                            FontSize="15"
+                            FontFamily="Monserrat"
+                            Cursor="Hand"
+                            Grid.Column="2"
+                            Margin="0,50,0,0"
+                            Click="btnLogin_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="DeepSkyBlue"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="SkyBlue"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="150" Height="40"
+                                        CornerRadius="20"
+                                        Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                </Border>
+
+                            </ControlTemplate>
+                        </Button.Template>
+
+                    </Button>
+
+                </StackPanel>
+            </Grid>
+            </Grid>
+
+        </Border>
+    </Border>
+
+    
+</Window>

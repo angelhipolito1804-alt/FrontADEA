@@ -1,0 +1,34 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--Colores Primarios-->
+    <Color x:Key="primarioColor1">#000040</Color>
+    <Color x:Key="primarioColor2">#191970</Color>
+    <Color x:Key="secundarioColor1">#1E90FF</Color>
+    <Color x:Key="secundarioColor2">#04547e</Color>
+    
+    <!--Bordes-->
+    <Color x:Key="windowColor1">#1E90FF</Color>
+    
+    <!--Palette-->
+    <SolidColorBrush x:Key="color1" Color="#D3D3D3"/>
+    <SolidColorBrush x:Key="color2" Color="#87CEEB"/>
+    <SolidColorBrush x:Key="color3" Color="#48D1CC"/>
+    <SolidColorBrush x:Key="color4" Color="#5c8ca9"/>
+    <SolidColorBrush x:Key="color5" Color="#DC143C"/>
+    <SolidColorBrush x:Key="color6" Color="#244454"/>
+
+    <!--Font Colors-->
+    <SolidColorBrush x:Key="titulo1" Color="#E0E1F1"/>
+    <SolidColorBrush x:Key="titulo2" Color="#D5CFF5"/>  
+    <SolidColorBrush x:Key="titulo3" Color="#BCBEE0"/>
+    <SolidColorBrush x:Key="plainText1" Color="#9497CD"/>
+    <SolidColorBrush x:Key="plainText2" Color="#7C80C2"/>
+    <SolidColorBrush x:Key="plainText3" Color="#FFF5EE"/>
+    
+    <!--Panel Colors-->
+    <SolidColorBrush x:Key="panel1" Color="#04709e"/>
+    <SolidColorBrush x:Key="panel2" Color="#04547e"/>
+    <SolidColorBrush x:Key="panel3" Color="#244454"/>
+    
+</ResourceDictionary>

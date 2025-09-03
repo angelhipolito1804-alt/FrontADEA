@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net5.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Imagenes\4a1a422e85e7ad686bc225c96b3c1df7.jpeg" />
+    <None Remove="Imagenes\adea-cloud.jpg" />
+    <None Remove="Imagenes\icon-5359553_960_720.png" />
+    <None Remove="Imagenes\png-clipart-computer-icons-acceso-microsoft-computer-program-microsoft-office-thumbnail.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Helpers\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FontAwesome.Sharp" Version="6.6.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Imagenes\4a1a422e85e7ad686bc225c96b3c1df7.jpeg" />
+    <Resource Include="Imagenes\adea-cloud.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Imagenes\icon-5359553_960_720.png" />
+    <Resource Include="Imagenes\png-clipart-computer-icons-acceso-microsoft-computer-program-microsoft-office-thumbnail.png" />
+  </ItemGroup>
+
+</Project>
